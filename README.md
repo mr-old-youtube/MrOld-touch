@@ -8,10 +8,11 @@ Hỗ trợ kỹ thuật https://m.me/100194225154263
 
 ---
 
-## 🎯 TÍNH NĂNG NỔI BẬT (FIRMWARE v1.1.7)
+## 🎯 TÍNH NĂNG NỔI BẬT (FIRMWARE v1.2.0)
+* 🔐 **Mở kho mật khẩu bằng vân tay với tiện ích tinyTouch Vault (Mới trên v1.2.0):** Tiện ích Chrome dùng tài khoản Bitwarden (hoặc máy chủ tự lưu trữ như Vaultwarden). Khi kho bị khóa, chỉ cần chạm vân tay thay vì gõ mật khẩu chính. Chạy trên Chrome, Edge, Brave cho cả macOS và Windows.
 * 🛡️ **Khóa bảo mật sinh trắc học FIDO2 Passkeys (Chuẩn quốc tế):** Tích hợp phần cứng FIDO2 / CTAP2.1 & WebAuthn cao cấp (tương đương YubiKey Bio). Đăng nhập không cần mật khẩu (Passwordless) siêu tốc và an toàn tuyệt đối cho Google, Microsoft, Apple ID, GitHub, Binance, X (Twitter), Bitwarden... Chống tấn công lừa đảo (Phishing-resistant) 100% nhờ xác thực trực tiếp qua cảm biến vân tay phần cứng.
 * ⚡ **Mở khóa máy tính 1 chạm siêu tốc:** Chạm nhẹ ngón tay để tự động mở khóa màn hình ngay tức thì trên cả **macOS, Windows và Linux**.
-* 🖐️ **Quản lý vân tay trực tiếp 100% trong App (Mới trên v1.1.7):** Xem trạng thái 5 khe vân tay (Slot), đăng ký ngón mới, đăng ký lại hoặc xóa vân tay trực quan ngay trong ứng dụng macOS và Windows mà **không cần truy cập Web Controller**.
+* 🖐️ **Quản lý vân tay trực tiếp 100% trong App:** Xem trạng thái 5 khe vân tay (Slot), đăng ký ngón mới, đăng ký lại hoặc xóa vân tay trực quan ngay trong ứng dụng macOS và Windows mà **không cần truy cập Web Controller**.
 * 🌙 **Tự động đánh thức USB Remote Wakeup & DCD Hardware Resume:** Chạm ngón tay khi máy tính đang ngủ sâu (Deep Sleep) hoặc màn hình tắt — chip tự phát xung phần cứng đánh thức màn hình và gõ chuẩn xác toàn bộ mật khẩu trong nháy mắt.
 * 🛡️ **Chống dính phím cứng (Shift/Cmd/Alt):** Tự động phát hiện khi tay bạn vô tình tì vào phím Shift, Command hoặc Option trên bàn phím Mac và đợi bạn nhả ra mới gõ pass, chống gõ sai mật khẩu 100%.
 * 👁️ **Tự kiểm tra kết quả mở khóa & Stealth LED:** App tự động đối soát cửa sổ màn hình khóa để nhận diện. Đèn LED chỉ sáng phản hồi khi chạm vân tay và tự động tắt hoàn toàn khi ở chế độ chờ.
@@ -27,9 +28,6 @@ Hỗ trợ kỹ thuật https://m.me/100194225154263
 
 ## 🍎 CÁCH 1: SỬ DỤNG ỨNG DỤNG MENU BAR TRÊN MACOS (KHUYÊN DÙNG CHO MAC)
 *(Ứng dụng đồ họa chạy nền trên thanh Menu Bar, hỗ trợ mở khóa màn hình kể cả khi Sleep, xác thực sudo, quản lý 5 slot vân tay và bảo vệ chống lộ mật khẩu)*
-
-> 💡 **ĐIỂM MỚI TỪ PHIÊN BẢN v1.1.7:**  
-> Bạn có thể **đăng ký và quản lý vân tay trực tiếp 100% ngay trong ứng dụng macOS**. Không còn bắt buộc phải truy cập Web Controller trước như các phiên bản cũ!
 
 ### 📌 Bước 1: Cài đặt ứng dụng từ file `.dmg`
 1. Tải về file [**tinyTouch-macOS.dmg (Bản mới nhất)**](https://github.com/mr-old-youtube/MrOld-touch/releases/latest/download/tinyTouch-macOS.dmg).
@@ -182,9 +180,9 @@ Bất cứ khi nào máy Mac của bạn hiển thị ô nhập mật khẩu:
 
 ---
 
-## 🛡️ HƯỚNG DẪN SỬ DỤNG TÍNH NĂNG FIDO2 PASSKEYS (MỚI TRÊN v1.0.6)
+## 🛡️ HƯỚNG DẪN SỬ DỤNG TÍNH NĂNG FIDO2 PASSKEYS
 
-Từ phiên bản Firmware **v1.0.6**, tinyTouch đóng vai trò như một **Khóa bảo mật sinh trắc học FIDO2 cao cấp** (chuẩn CTAP2.1 / WebAuthn, tương tự YubiKey Bio). Bạn có thể đăng nhập vào hàng ngàn dịch vụ lớn (Google, Apple ID, Microsoft, GitHub, Binance, X/Twitter, Bitwarden...) hoàn toàn không cần mật khẩu (Passwordless) và miễn nhiễm với các cuộc tấn công lừa đảo đánh cắp tài khoản (Phishing).
+tinyTouch đóng vai trò như một **Khóa bảo mật sinh trắc học FIDO2 cao cấp** (chuẩn CTAP2.1 / WebAuthn, tương tự YubiKey Bio). Bạn có thể đăng nhập vào hàng ngàn dịch vụ lớn (Google, Apple ID, Microsoft, GitHub, Binance, X/Twitter, Bitwarden...) hoàn toàn không cần mật khẩu (Passwordless) và miễn nhiễm với các cuộc tấn công lừa đảo đánh cắp tài khoản (Phishing).
 
 ### 1. Đăng ký Passkey cho tài khoản:
 1. Đăng nhập vào website hỗ trợ Passkey (ví dụ: Google Account, Microsoft, GitHub, Binance, Bitwarden...).
@@ -204,6 +202,49 @@ Từ phiên bản Firmware **v1.0.6**, tinyTouch đóng vai trò như một **Kh
   * Xem tổng số Passkey đã lưu trữ trên chip.
   * Xem tên miền dịch vụ (Domain/RP ID), tên tài khoản (Username) và số lần đăng nhập (Sign Counter).
   * Xóa từng Passkey riêng lẻ hoặc xóa toàn bộ chỉ với 1 click (yêu cầu chạm vân tay để xác nhận quyền bảo mật).
+
+---
+
+## 🔐 MỞ KHO MẬT KHẨU BẰNG VÂN TAY VỚI TINYTOUCH VAULT (MỚI TRÊN v1.2.0)
+
+**tinyTouch Vault** là tiện ích trình duyệt quản lý mật khẩu, dùng tài khoản **Bitwarden** của bạn (hoặc máy chủ tự lưu trữ như **Vaultwarden**). Kho mật khẩu tự khóa sau một thời gian. Lúc đó bạn chỉ cần **chạm vân tay vào tinyTouch** để mở lại, không phải gõ mật khẩu chính (Master Password).
+
+### 📌 Yêu cầu
+* Thiết bị tinyTouch chạy firmware **v1.2.0**. Cập nhật tại [https://touch.mrold.xyz/](https://touch.mrold.xyz/) nếu cần.
+* Đã cài **ứng dụng tinyTouch v1.2.0** cho macOS hoặc Windows (xem **Cách 1** hoặc **Cách 2** ở trên) và đã đăng ký vân tay.
+* Trình duyệt **Google Chrome, Microsoft Edge hoặc Brave**.
+
+### 📌 Bước 1: Cài tiện ích tinyTouch Vault
+1. Mở link Chrome Web Store: 👉 **[Thêm tinyTouch Vault vào Chrome](https://chromewebstore.google.com/detail/bepmfccphemebknfbdjgdoghkimihlfa?utm_source=item-share-cb)**
+2. Bấm **"Thêm vào Chrome"** (Add to Chrome) $\rightarrow$ **"Thêm tiện ích"**.
+3. Bấm biểu tượng mảnh ghép 🧩 trên thanh công cụ $\rightarrow$ ghim **tinyTouch Vault** cho dễ dùng.
+
+### 📌 Bước 2: Đăng nhập tài khoản
+* Đăng nhập bằng email và mật khẩu chính của tài khoản Bitwarden, hoặc bấm **"Đăng nhập bằng mã khoá"** để dùng Passkey (có thể dùng chính tinyTouch làm khóa bảo mật).
+* Nếu dùng máy chủ riêng (Vaultwarden): tại màn đăng nhập, ở mục chọn máy chủ, chọn **"tự lưu trữ"** $\rightarrow$ nhập địa chỉ máy chủ của bạn.
+
+### 📌 Bước 3: Bật mở khóa bằng tinyTouch
+1. Trong tiện ích, vào **Cài đặt** $\rightarrow$ **Bảo mật tài khoản**.
+2. Bấm **"Thiết lập tinyTouch"** $\rightarrow$ nhập mật khẩu chính **một lần duy nhất** để xác nhận.
+3. Khi tiện ích báo *"Cảm biến đã sẵn sàng. Chạm tinyTouch ngay."* $\rightarrow$ **chạm ngón tay đã đăng ký** vào cảm biến.
+4. 🎉 **Hoàn tất!** Từ giờ khi kho bị khóa, màn hình mở khóa sẽ hiện **tinyTouch ở trên cùng**, ô mật khẩu chính vẫn nằm bên dưới để dùng khi cần.
+
+### 📌 Sử dụng hằng ngày
+* Kho bị khóa $\rightarrow$ bấm **"Mở khóa bằng tinyTouch"** $\rightarrow$ **chạm vân tay** là vào kho ngay.
+* **Chạm nhầm ngón?** Tiện ích sẽ báo vân tay không khớp và **tự hỏi lại**, bạn chỉ cần chạm lại đúng ngón mà không phải bấm gì thêm.
+* Khi tự điền mật khẩu vào trang web mà kho đang khóa, tiện ích cũng có thể mở kho bằng tinyTouch.
+
+### 🛡️ An toàn như thế nào?
+* **Mật khẩu chính của bạn không bao giờ được lưu hay gửi đi.** Chìa khóa mở kho được ứng dụng tinyTouch giữ trên máy và chỉ trả ra sau khi bạn chạm đúng ngón tay đã ghép.
+* Chìa khóa **tự vô hiệu** khi rút thiết bị, khi máy tính đang khóa, khi đăng nhập Windows bằng tài khoản khác, hoặc khi bộ vân tay trên thiết bị thay đổi (đăng ký lại / xóa ngón). Khi đó bạn chỉ cần mở bằng mật khẩu chính rồi **thiết lập lại tinyTouch** một lần.
+
+### ❓ Xử lý sự cố
+* **Báo "tinyTouch chưa mở được kho"?** Kiểm tra ứng dụng tinyTouch đang chạy (biểu tượng trên Menu Bar / khay hệ thống) và thiết bị đã cắm, rồi thử lại.
+* **Mới cài ứng dụng mà tiện ích chưa nhận?** Thoát hẳn trình duyệt rồi mở lại.
+* **Trên Windows vẫn không thiết lập được?** Mở PowerShell và chạy công cụ chẩn đoán đi kèm bộ cài, rồi gửi kết quả cho bộ phận hỗ trợ:
+  ```powershell
+  powershell -ExecutionPolicy Bypass -File "C:\Program Files\tinyTouch\diagnose-bitwarden.ps1"
+  ```
 
 ---
 
@@ -382,3 +423,4 @@ curl -sL https://github.com/mr-old-youtube/MrOld-touch/releases/latest/download/
 
 #### 4. Thiết bị có lưu mật khẩu của tôi an toàn không?
 > 🛡️ **Tuyệt đối an toàn!** Mật khẩu được mã hóa phần cứng chuẩn **XTS-AES 256-bit** trực tiếp trong bộ nhớ Flash của chip. Kể cả khi có người tháo rời cảm biến hoặc can thiệp vật lý cũng không thể đọc trộm được mật khẩu.
+
